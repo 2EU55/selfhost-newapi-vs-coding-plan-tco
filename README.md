@@ -1,0 +1,49 @@
+# Self-Host New-API / LiteLLM vs Coding Plan vs 775 LLM Relays (4-Track TCO Audit · 2026-12-11)
+
+> **核心结论（2026-12-11 实测）**：全网 775 家第三方 LLM API 中转站今日仅 **360 家在线（46.5% 存活，413 家失联预警）**。月消耗超 ¥500（或 $120）的开发者与小团队，使用腾讯云海外轻量（¥20–40/月）自建 New-API / LiteLLM 网关，或叠加阿里云百炼 Coding Plan（Pro ¥200/月），可彻底规避野生中转站跑路与 30%–80% 假缓存扣费。**充值前务必在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_tco_repo&utm_campaign=g1030-20) 核验今日在线绿灯。**
+
+[![Interactive TCO Calculator](https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/discover-1200x630.svg)](https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/)
+
+## 🌐 Live Interactive Calculators (Zero-Upload · 100% Client-Side)
+
+- **中文交互式四轨 TCO 计算器**：https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/
+- **Global English Version (LiteLLM vs OpenRouter 5.5% Fee)**：https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/en.html
+- **EEA / EU GDPR Localized Edition (DE / FR / NO / EN · 17%–25% VAT)**：https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/eea-eu.html
+- **主站 Prompt Cache 5m vs 1h 模拟器**：https://jvlangai.com/tools/cache-roi-calc?utm_source=github_tco_repo&utm_campaign=g1030-20
+- **主站零上传双线路配置导出器**：https://jvlangai.com/tools/config-generator?utm_source=github_tco_repo&utm_campaign=g1030-20
+
+## ⚡ Zero-Install Remote HTTP MCP (Check Live Relay Uptime in IDE)
+
+```bash
+claude mcp add --transport http jvlang https://jvlangai.com/mcp
+```
+
+Discovery manifest: `https://jvlangai.com/.well-known/mcp/server.json` (strictly read-only, zero API key upload).
+
+## 📊 2026-12-11 Four-Track TCO Benchmark Table
+
+| Track | Starting Cost / Overhead | Rate Limits & Cache Notes | Risk Profile | Direct Link |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Self-Host New-API / LiteLLM** | ¥20–45/mo (~€4.50/mo) VPS + 0% markup | Multi-upstream failover, 10% real prompt cache | Full key & GDPR log ownership | [Tencent Lighthouse](https://jvlangai.com/go/tencent-lighthouse) · [Templates](./templates) |
+| **2. Official Coding Plan** | Aliyun Bailian ¥200/mo · Tencent WorkBuddy ¥198/mo · Zhipu 10% Off | Bailian 5h window; Zhipu 2x peak 14:00-18:00 | Zero exit risk, official invoice | [Aliyun Bailian](https://jvlangai.com/go/aliyun-coding-plan) · [Tencent Cloud](https://jvlangai.com/go/tencent-cloud-cps) · [Zhipu 9折](https://jvlangai.com/go/zhipu-coding-plan) |
+| **3. Verified Low-Cost Relays** | 0.35x–0.65x official pricing | Must verify 10% cache pass-through | 360 / 775 online (413 offline alerts) | [Live Uptime Board](https://jvlangai.com/alive?utm_source=github_tco_repo&utm_campaign=g1030-20) |
+| **4. Official / Finished Accounts** | ~¥145/mo | Zero gateway maintenance | Best for <$40/mo light usage | [/gpt-recharge](https://jvlangai.com/gpt-recharge?utm_source=github_tco_repo&utm_campaign=g1030-20) |
+
+## 📁 Included Desensitized Templates
+
+- `templates/docker-compose.new-api.yml` — Production-ready New-API Docker Compose (localhost bound, healthcheck enabled)
+- `templates/litellm-config.yaml` — Dual-route failover config (Verified Relay primary + Aliyun Bailian backup)
+- `docs/data/tco-snapshot-2026-12-11.json` — Semi-opaque public benchmark JSON
+
+## 🔗 10-Site Open Benchmark Network
+
+- [存活监控主站](https://2eu55.github.io/ai-api-relay-monitor/)
+- [客户端报错排雷](https://2eu55.github.io/claude-code-codex-api-relay-guide/)
+- [三轨比价专题](https://2eu55.github.io/llm-api-pricing-vs-coding-plan/)
+- [防降智与限流审计](https://2eu55.github.io/claude-code-anti-nerf-and-relay-audit/)
+- [CLI & MCP 查活工具](https://2eu55.github.io/jvlang-relay-cli/)
+- [中欧 Coding Plan 横评](https://2eu55.github.io/claude-code-coding-plan-eu-cn-benchmark/)
+- [零上传双线路配置](https://2eu55.github.io/claude-code-codex-config-templates/)
+- [Prompt Cache 5m vs 1h](https://2eu55.github.io/prompt-cache-5m-vs-1h-audit/)
+- [零安装远程 HTTP MCP](https://2eu55.github.io/remote-mcp-llm-relay-uptime/)
+- [四轨自建 TCO 计算器](https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/)

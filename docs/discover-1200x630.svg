@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="20" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <rect x="48" y="42" width="1104" height="8" rx="4" fill="url(#accent)"/>
+  <text x="84" y="106" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">JVLANG AI LIVE BENCHMARK · 2026-12-11</text>
+  <text x="84" y="164" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="800">Self-Host New-API / LiteLLM vs Coding Plan vs Relays</text>
+  <text x="84" y="206" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="22">775 LLM Relays Monitored Daily · 360 Online (46.5%) · 413 Offline Alerts · 4-Track TCO Audit</text>
+  <g transform="translate(84,244)">
+    <rect width="244" height="196" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+    <text x="20" y="38" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">1. Self-Host Gateway</text>
+    <text x="20" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">¥20–40/mo</text>
+    <text x="20" y="118" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="16">Tencent Lighthouse HK/SG</text>
+    <text x="20" y="146" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15">New-API / LiteLLM Docker</text>
+    <text x="20" y="174" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15">0% Markup · Full GDPR</text>
+  </g>
+  <g transform="translate(348,244)">
+    <rect width="244" height="196" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="2"/>
+    <text x="20" y="38" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">2. Official Coding Plan</text>
+    <text x="20" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">¥198–200/mo</text>
+    <text x="20" y="118" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="16">Aliyun Bailian / Tencent</text>
+    <text x="20" y="146" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15">Zhipu GLM 10% Off</text>
+    <text x="20" y="174" fill="#34d399" font-family="Segoe UI, Arial, sans-serif" font-size="15">Compliant · Zero Exit Risk</text>
+  </g>
+  <g transform="translate(612,244)">
+    <rect width="244" height="196" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <text x="20" y="38" fill="#f59e0b" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">3. Verified Relays</text>
+    <text x="20" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">46.5% Alive</text>
+    <text x="20" y="118" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="16">360 / 775 Online Today</text>
+    <text x="20" y="146" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15">413 Offline / Exit Alerts</text>
+    <text x="20" y="174" fill="#fbbf24" font-family="Segoe UI, Arial, sans-serif" font-size="15">Check Green Light First</text>
+  </g>
+  <g transform="translate(876,244)">
+    <rect width="240" height="196" rx="14" fill="#1e293b" stroke="#a78bfa" stroke-width="2"/>
+    <text x="20" y="38" fill="#a78bfa" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">4. OpenRouter / EEA</text>
+    <text x="20" y="84" fill="#f8fafc" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="800">5.5% + VAT</text>
+    <text x="20" y="118" fill="#cbd5e1" font-family="Segoe UI, Arial, sans-serif" font-size="16">EU 19%–25% VAT Tax</text>
+    <text x="20" y="146" fill="#94a3b8" font-family="Segoe UI, Arial, sans-serif" font-size="15">Claude Duet Excluded EEA</text>
+    <text x="20" y="174" fill="#c4b5fd" font-family="Segoe UI, Arial, sans-serif" font-size="15">Zero-Install Remote MCP</text>
+  </g>
+  <rect x="84" y="472" width="1032" height="74" rx="12" fill="#0b1324" stroke="#334155" stroke-width="1.5"/>
+  <text x="110" y="505" fill="#e2e8f0" font-family="Consolas, monospace" font-size="19" font-weight="700">claude mcp add --transport http jvlang https://jvlangai.com/mcp</text>
+  <text x="110" y="532" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="16">Live Status &amp; Verified Pricing: https://jvlangai.com/alive  |  Prompt Cache Calculator: https://jvlangai.com/tools/cache-roi-calc</text>
+</svg>

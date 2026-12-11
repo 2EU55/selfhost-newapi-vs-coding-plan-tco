@@ -1,0 +1,54 @@
+{
+  "updatedAt": "2026-12-11",
+  "canonicalSource": "https://jvlangai.com/alive",
+  "remoteMcpEndpoint": "https://jvlangai.com/mcp",
+  "remoteMcpDiscovery": "https://jvlangai.com/.well-known/mcp/server.json",
+  "summary": {
+    "monitoredRelays": 775,
+    "onlineRelays": 360,
+    "survivalRatePct": 46.5,
+    "offlineAlerts": 413,
+    "claudeActiveRelays": 347,
+    "openRouterFeePct": 5.5,
+    "eeaVatRangePct": "19%-25%"
+  },
+  "tracks": [
+    {
+      "id": "selfhost-gateway",
+      "name": "自建 New-API / LiteLLM 网关（腾讯云海外轻量 HK/SG）",
+      "baseMonthlyCny": 32,
+      "baseMonthlyEur": 4.5,
+      "markupPct": 0,
+      "privacy": "100% 自主掌控日志与 Key，符合 GDPR / 企业审计",
+      "ctaUrl": "https://jvlangai.com/go/tencent-lighthouse"
+    },
+    {
+      "id": "official-coding-plan",
+      "name": "合规大厂 Coding Plan（阿里云百炼 Pro / 腾讯云 WorkBuddy / 智谱 GLM）",
+      "baseMonthlyCny": 200,
+      "baseMonthlyEur": 26,
+      "markupPct": 0,
+      "privacy": "官方合规开发票，0 跑路风险（注意智谱 14:00-18:00 双倍扣分 / 百炼 5h 滚动窗）",
+      "ctaUrl": "https://jvlangai.com/go/aliyun-coding-plan"
+    },
+    {
+      "id": "verified-relay",
+      "name": "近 30 天实测稳定低价中转站（360/775 在线）",
+      "baseMonthlyCny": 0,
+      "baseMonthlyEur": 0,
+      "effectiveRatioVsOfficial": 0.42,
+      "privacy": "充值前须在 jvlangai.com/alive 核验今日在线绿灯与 10% 真 Prompt Cache 透传",
+      "ctaUrl": "https://jvlangai.com/alive?utm_source=github_tco_pages&utm_campaign=g1030-20"
+    },
+    {
+      "id": "finished-account",
+      "name": "官方成品号 / 稳定直充（轻中度免折腾）",
+      "baseMonthlyCny": 145,
+      "baseMonthlyEur": 20,
+      "markupPct": 0,
+      "privacy": "免配网关、免算 Prompt Cache 溢价，适合月消耗 < $40 开发者",
+      "ctaUrl": "https://jvlangai.com/gpt-recharge?utm_source=github_tco_pages&utm_campaign=g1030-20"
+    }
+  ],
+  "note": "Semi-opaque public summary only. Verify daily green-light status at https://jvlangai.com/alive before topping up."
+}

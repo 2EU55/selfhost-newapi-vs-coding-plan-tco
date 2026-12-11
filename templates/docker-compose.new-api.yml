@@ -1,0 +1,23 @@
+# Desensitized New-API Docker Compose Template (2026-12-11)
+# Source: https://jvlangai.com/alive?utm_source=github_tco_repo&utm_campaign=g1030-20
+# Deploy on Tencent Cloud Lighthouse (HK/SG 2C2G ~20-40 CNY/mo): https://jvlangai.com/go/tencent-lighthouse
+services:
+  new-api:
+    image: calciumion/new-api:latest
+    container_name: new-api-gateway
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      - TZ=Asia/Shanghai
+      - SESSION_SECRET=REPLACE_WITH_32_CHAR_RANDOM_HEX
+      - CRYPTO_SECRET=REPLACE_WITH_32_CHAR_RANDOM_HEX
+      - BATCH_UPDATE_ENABLED=true
+      - STREAMING_TIMEOUT=180
+    volumes:
+      - ./data:/data
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:3000/api/status"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

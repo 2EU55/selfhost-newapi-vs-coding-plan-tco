@@ -1,0 +1,24 @@
+# Desensitized LiteLLM Proxy Dual-Route Failover Config (2026-12-11)
+# Verify live relay uptime before adding upstream: https://jvlangai.com/alive?utm_source=github_tco_repo&utm_campaign=g1030-20
+# Zero-install Remote MCP check: claude mcp add --transport http jvlang https://jvlangai.com/mcp
+model_list:
+  - model_name: claude-sonnet-primary
+    litellm_params:
+      model: anthropic/claude-sonnet-4-6
+      api_base: https://REPLACE_WITH_VERIFIED_RELAY/v1
+      api_key: os.environ/PRIMARY_RELAY_KEY
+      extra_headers:
+        anthropic-beta: prompt-caching-2024-07-31
+
+  - model_name: claude-sonnet-primary
+    litellm_params:
+      model: openai/qwen3-coder-plus
+      api_base: https://dashscope.aliyuncs.com/compatible-mode/v1
+      api_key: os.environ/ALIYUN_BAILIAN_KEY
+
+router_settings:
+  routing_strategy: simple-shuffle
+  num_retries: 2
+  timeout: 60
+  allowed_fails: 2
+  cooldown_time: 120
