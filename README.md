@@ -1,5 +1,9 @@
 # Self-Host New-API / LiteLLM vs Coding Plan vs 775 LLM Relays (4-Track TCO Audit · 2026-12-11)
 
+<!-- JVLANG_W54_SYNC -->
+> **2026-12-12 Live Telemetry (776 Relays · 356 Online 45.9%)**: [GPT-6.3 Astra ($8/$40) Live Quotes](https://jvlangai.com/models/gpt-6-3-astra?utm_source=github_readme&utm_campaign=g1030-14) · [Gemini 4 Argon 12/15 Sunset Alternatives](https://jvlangai.com/models/gemini-4-neon?utm_source=github_readme&utm_campaign=g1030-14) · [26.9KB Zero-Upload Anti-Nerf Detector](https://jvlangai.com/tools/fake-model-detector-prompts?utm_source=github_readme&utm_campaign=g1030-14) · [776-Relay Green-Light Board (/alive)](https://jvlangai.com/alive?utm_source=github_readme&utm_campaign=g1030-14)
+<!-- /JVLANG_W54_SYNC -->
+
 > **核心结论（2026-12-11 实测）**：全网 775 家第三方 LLM API 中转站今日仅 **360 家在线（46.5% 存活，413 家失联预警）**。月消耗超 ¥500（或 $120）的开发者与小团队，使用腾讯云海外轻量（¥20–40/月）自建 New-API / LiteLLM 网关，或叠加阿里云百炼 Coding Plan（Pro ¥200/月），可彻底规避野生中转站跑路与 30%–80% 假缓存扣费。**充值前务必在 [jvlangai.com/alive](https://jvlangai.com/alive?utm_source=github_tco_repo&utm_campaign=g1030-20) 核验今日在线绿灯。**
 
 [![Interactive TCO Calculator](https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/discover-1200x630.svg)](https://2eu55.github.io/selfhost-newapi-vs-coding-plan-tco/)
